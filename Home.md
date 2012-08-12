@@ -2,6 +2,9 @@ Welcome to the QtWebsocket wiki!
 
 A Qt Websocket server.
 
-* [Functionnalities](https://github.com/ant-lafarge/QtWebsocket/wiki/Functionnalities)
 * [How to install](https://github.com/ant-lafarge/QtWebsocket/wiki/Install)
+* [Functionnalities](https://github.com/ant-lafarge/QtWebsocket/wiki/Functionnalities)
+* [Compatibility](https://github.com/ant-lafarge/QtWebsocket/wiki/Compatibility)
 * [Todo list](https://github.com/ant-lafarge/QtWebsocket/wiki/Todo)
+
+Thanks for your interest.
