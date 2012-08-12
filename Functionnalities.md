@@ -1,5 +1,3 @@
-The project supports first websocket protocol implementation (native webkit, safari…), websocket protocol version 13 (Google Chrome 16+ & Firefox 9+) and websocket protocol version 8 (some last releases of Chrome and Firefox).
-
 Implemented functionnalities:
 * Opening handshake
 * Closing handshake
@@ -8,3 +6,4 @@ Implemented functionnalities:
 * Control frames (ping, pong)
 * Differents payload Lengths
 * Multi-frames (send and receive)
+* Support for websocket protocol version 0, 8 and 13
