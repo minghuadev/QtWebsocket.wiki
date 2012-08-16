@@ -6,5 +6,6 @@ A Qt Websocket server.
 * [Functionnalities](https://github.com/ant-lafarge/QtWebsocket/wiki/Functionnalities)
 * [Compatibility](https://github.com/ant-lafarge/QtWebsocket/wiki/Compatibility)
 * [Todo list](https://github.com/ant-lafarge/QtWebsocket/wiki/Todo)
+* [Websocket drafts](https://github.com/ant-lafarge/QtWebsocket/wiki/Websocket-drafts)
 
 Thanks for your interest.
