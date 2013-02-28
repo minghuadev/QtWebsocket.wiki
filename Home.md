@@ -8,5 +8,6 @@ A Qt Websocket server.
 * [Todo list](https://github.com/ant-lafarge/QtWebsocket/wiki/Todo)
 * [Websocket drafts](https://github.com/ant-lafarge/QtWebsocket/wiki/Websocket-drafts)
 * [QtWebsocket-for-Qt4](https://github.com/ant-lafarge/QtWebsocket/wiki/Qt4)
+* [Contribution information](https://github.com/ant-lafarge/QtWebsocket/wiki/Contributions)
 
 Thanks for your interest.
